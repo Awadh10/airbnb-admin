@@ -1,0 +1,8 @@
+export default function Dashboard() {
+  return (
+    <div>
+      <h1 className="text-2xl font-bold mb-4">Dashboard Overview</h1>
+      <p>Airbnb style analytics will appear here.</p>
+    </div>
+  );
+}
